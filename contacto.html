@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Justin Capcha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <canvas id="neural-network-canvas"></canvas>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">&lt;Justin Capcha/&gt;</a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre Mí</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="container">
+      <h1 class="page-title">&lt;Contactame/&gt;</h1>
+      <p class="page-description">Envíame un mensaje directo para proyectos.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="glass-panel contact-info">
+          <h2>Información de Contacto</h2>
+          
+          <div class="info-item">
+            <i class="fas fa-envelope icon"></i>
+            <div>
+              <span>Correo Electrónico</span>
+              <p>capcha.justin5u@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-phone icon"></i>
+            <div>
+              <span>Teléfono / WhatsApp</span>
+              <p>(+51) 941546770</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt icon"></i>
+            <div>
+              <span>Ubicación</span>
+              <p>Ate Vitarte, Lima, Perú</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formulario con Formspree -->
+        <div class="glass-panel contact-form-box">
+          <form action="https://formspree.io/f/capcha.justin5u@gmail.com" method="POST" class="contact-form">
+            <div class="form-group">
+              <label for="name">Nombre Completo</label>
+              <input type="text" id="name" name="name" placeholder="Tu Nombre" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo Electrónico</label>
+              <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensaje</label>
+              <textarea id="message" name="message" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Enviar Mensaje <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container">
+      <p class="copyright">&copy; 2026 Justin Marcelo Axl Capcha Ochoa. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
